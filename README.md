@@ -142,8 +142,8 @@ pipeline; **você não precisa instalá-las manualmente**. As versões fixadas s
 ## Instalação
 
 ```bash
-git clone https://github.com/GimenezEGT/variant-pipe.git
-cd variant-pipe
+git clone https://github.com/GimenezEGT/VariantPipe.git
+cd VariantPipe
 ```
 
 Não há nada a compilar. Na primeira execução, o Nextflow constrói os ambientes
