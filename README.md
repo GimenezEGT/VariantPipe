@@ -142,7 +142,7 @@ pipeline; **você não precisa instalá-las manualmente**. As versões fixadas s
 ## Instalação
 
 ```bash
-git clone https://github.com/<seu-usuario>/variant-pipe.git
+git clone https://github.com/GimenezEGT/variant-pipe.git
 cd variant-pipe
 ```
 
