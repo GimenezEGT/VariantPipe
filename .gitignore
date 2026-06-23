@@ -1,0 +1,7 @@
+work/
+resultados/
+.nextflow*
+*.fast*
+*.gb
+*.bam
+!test_data/
